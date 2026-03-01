@@ -104,7 +104,7 @@ src/
 
 We are a dedicated team focused on building the future of secure digital commerce.
 
-| Developer | Role | Profile |
+| Developer | Role | 
 | :--- | :--- | :--- |
 | **Shubhra Ghosh** | Software Developer & Founder | 
 | **Devaki Nandan Karna** | Backend Developer | 
